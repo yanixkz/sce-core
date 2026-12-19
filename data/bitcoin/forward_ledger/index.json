@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T18:52:51.273268+00:00",
+  "generated_at": "2026-12-19T21:57:21.205381+00:00",
   "last_forecast_at": "2026-12-19T18:52:51.205315+00:00",
   "total_forecasts": 212,
   "forecasts_last_24h": 2,
@@ -11644,7 +11644,27 @@
           "target_bar_close": "2026-12-19T19:15:00+00:00"
         }
       },
-      "outcome": null
+      "outcome": {
+        "forecast_id": "b995cbc64fdf2d9d532f110c3d99453e06949b81b1e584e940ba944c1be6e953",
+        "outcomes": {
+          "15": {
+            "actual_price": 46828.11,
+            "flat_abs_pct": 0.0734713817428048,
+            "momentum_abs_pct": 0.26819764456710155,
+            "momentum_brier": 0.30250000000000005,
+            "momentum_direction_correct": false
+          },
+          "30": {
+            "actual_price": 46904.39,
+            "flat_abs_pct": 0.23648467433563472,
+            "momentum_abs_pct": 0.6255580168098756,
+            "momentum_brier": 0.30250000000000005,
+            "momentum_direction_correct": false
+          }
+        },
+        "resolved_at": "2026-12-19T21:57:21.124723+00:00",
+        "status": "RESOLVED"
+      }
     }
   ]
 }
