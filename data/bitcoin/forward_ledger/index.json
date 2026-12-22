@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T15:46:03.719299+00:00",
-  "last_forecast_at": "2026-12-22T15:46:03.670067+00:00",
-  "total_forecasts": 218,
-  "forecasts_last_24h": 3,
+  "generated_at": "2026-12-22T21:04:32.145239+00:00",
+  "last_forecast_at": "2026-12-22T21:04:32.085951+00:00",
+  "total_forecasts": 219,
+  "forecasts_last_24h": 4,
   "expected_15m_bars_last_24h": 96,
   "entries": [
     {
@@ -11972,6 +11972,61 @@
           "momentum_p_up": 0.55,
           "momentum_price": 45655.62727184726,
           "target_bar_close": "2026-12-22T16:15:00+00:00"
+        }
+      },
+      "outcome": {
+        "forecast_id": "e68822601e1f357d2bc13abd47178648c7d98df33d7f792eab79efe65c76965c",
+        "outcomes": {
+          "15": {
+            "actual_price": 45513.7,
+            "flat_abs_pct": 0.06856965198981138,
+            "momentum_abs_pct": 0.19002125026924174,
+            "momentum_brier": 0.30250000000000005,
+            "momentum_direction_correct": false
+          },
+          "30": {
+            "actual_price": 45210.3,
+            "flat_abs_pct": 0.7347250286694861,
+            "momentum_abs_pct": 0.9777757301356222,
+            "momentum_brier": 0.30250000000000005,
+            "momentum_direction_correct": false
+          }
+        },
+        "resolved_at": "2026-12-22T21:04:31.804580+00:00",
+        "status": "RESOLVED"
+      }
+    },
+    {
+      "forecast_id": "fe12820f607355c809c028b8f43a9c479006f72e5e01cecec261caf729bea3eb",
+      "issued_at": "2026-12-22T21:04:32.085951+00:00",
+      "observed_bar_close": "2026-12-22T21:00:00+00:00",
+      "observed_price": 47001.09,
+      "source": "Coinbase Exchange BTC-USD 15m",
+      "source_snapshot_sha256": "955a8b2f9d5397375dd78b45977a7cabb42d265778fac71704ed87b6fe0ea08e",
+      "forecasts": {
+        "15": {
+          "effective_lead_minutes": 10.46523415,
+          "flat_p_up": 0.5,
+          "flat_price": 47001.09,
+          "momentum_80_interval": [
+            47175.22891638436,
+            47652.30333079844
+          ],
+          "momentum_p_up": 0.55,
+          "momentum_price": 47413.16608309765,
+          "target_bar_close": "2026-12-22T21:15:00+00:00"
+        },
+        "30": {
+          "effective_lead_minutes": 25.46523415,
+          "flat_p_up": 0.5,
+          "flat_price": 47001.09,
+          "momentum_80_interval": [
+            47489.763998892966,
+            48170.36719306837
+          ],
+          "momentum_p_up": 0.55,
+          "momentum_price": 47828.85499088216,
+          "target_bar_close": "2026-12-22T21:30:00+00:00"
         }
       },
       "outcome": null
