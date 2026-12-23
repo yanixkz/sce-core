@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T07:43:31.602277+00:00",
+  "generated_at": "2026-12-23T15:14:26.927710+00:00",
   "last_forecast_at": "2026-12-22T21:04:32.085951+00:00",
   "total_forecasts": 219,
-  "forecasts_last_24h": 3,
+  "forecasts_last_24h": 2,
   "expected_15m_bars_last_24h": 96,
   "entries": [
     {
