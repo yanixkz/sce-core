@@ -1,0 +1,37 @@
+{
+  "forecast_id": "76f91b02c5a5a8062411c3b70bfd8d07d0fe607b6ffdf3580cf0a0810ab18220",
+  "forecasts": {
+    "15": {
+      "effective_lead_minutes": 14.142669716666667,
+      "flat_p_up": 0.5,
+      "flat_price": 48320.85,
+      "momentum_80_interval": [
+        48096.88195737248,
+        48497.60902530553
+      ],
+      "momentum_p_up": 0.45,
+      "momentum_price": 48296.829880489284,
+      "target_bar_close": "2026-12-24T20:45:00+00:00"
+    },
+    "30": {
+      "effective_lead_minutes": 29.142669716666667,
+      "flat_p_up": 0.5,
+      "flat_price": 48320.85,
+      "momentum_80_interval": [
+        47990.435727109725,
+        48556.869294863645
+      ],
+      "momentum_p_up": 0.45,
+      "momentum_price": 48272.821701292974,
+      "target_bar_close": "2026-12-24T21:00:00+00:00"
+    }
+  },
+  "issued_at": "2026-12-24T20:30:51.439817+00:00",
+  "observed_bar_close": "2026-12-24T20:30:00+00:00",
+  "observed_bar_open": "2026-12-24T20:15:00+00:00",
+  "observed_price": 48320.85,
+  "run_id": "51661971357",
+  "source": "Coinbase Exchange BTC-USD 15m",
+  "source_snapshot_sha256": "2a5ad0d61692d52a7ed57d12368a252b1c3ec20e062601ae514e2096ff42f90c",
+  "status": "CAUSAL"
+}
