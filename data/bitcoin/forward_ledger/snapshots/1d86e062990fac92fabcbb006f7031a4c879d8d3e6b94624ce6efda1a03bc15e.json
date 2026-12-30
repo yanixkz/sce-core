@@ -1,0 +1,23 @@
+{
+  "best_ask": 48943.79,
+  "best_bid": 48943.78,
+  "book_sequence": 143000497396,
+  "candle_volume": {
+    "bar_open": "2026-12-30T21:15:00+00:00",
+    "last_closed_btc": 145.95081918,
+    "prior_96_median_btc": 77.24235626000001,
+    "relative_to_median": 1.8895179568153684
+  },
+  "fetched_at": "2026-12-30T21:35:59.417767+00:00",
+  "limitation": "REST snapshots and recent trades are not a 15m order-flow history or synchronized L2 stream",
+  "recent_taker_buy_btc": 14.78634829,
+  "recent_taker_sell_btc": 3.4528252,
+  "recent_trade_count": 1000,
+  "recent_trade_imbalance": 0.6213835893503528,
+  "source": "Coinbase Exchange BTC-USD REST",
+  "spread_bps": 0.0020431603322132253,
+  "status": "OBSERVED",
+  "top_10_ask_btc": 0.45893409,
+  "top_10_bid_btc": 1.42195049,
+  "top_10_size_imbalance": 0.512001858189512
+}
