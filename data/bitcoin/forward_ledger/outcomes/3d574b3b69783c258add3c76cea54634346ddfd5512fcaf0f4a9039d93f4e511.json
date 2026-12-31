@@ -1,0 +1,21 @@
+{
+  "forecast_id": "3d574b3b69783c258add3c76cea54634346ddfd5512fcaf0f4a9039d93f4e511",
+  "outcomes": {
+    "15": {
+      "actual_price": 49187.64,
+      "flat_abs_pct": 0.30727842835281854,
+      "momentum_abs_pct": 0.5394121461758018,
+      "momentum_brier": 0.30250000000000005,
+      "momentum_direction_correct": false
+    },
+    "30": {
+      "actual_price": 49162.78,
+      "flat_abs_pct": 0.25658197408648437,
+      "momentum_abs_pct": 0.7203105491029508,
+      "momentum_brier": 0.30250000000000005,
+      "momentum_direction_correct": false
+    }
+  },
+  "resolved_at": "2026-12-31T22:41:24.040002+00:00",
+  "status": "RESOLVED"
+}
